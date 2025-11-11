@@ -1,0 +1,143 @@
+:root {
+    --color-background: #ffe3e6; /* М'який рожевий фон */
+    --color-card-background: white;
+    --color-primary-text: #36384d;
+    --color-button: black;
+    --color-error: #ff6a6a;
+}
+
+body {
+    background-color: var(--color-background);
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    padding: 20px;
+}
+
+/* Стилі для основної картки підписки */
+.subscription-card {
+    background: var(--color-card-background);
+    border-radius: 20px;
+    max-width: 450px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    padding: 0; /* Зображення буде у верхній частині без відступів */
+    text-align: center;
+}
+
+.header-illustration {
+    /* Робимо зображення верхнім елементом картки */
+    width: 100%;
+    border-radius: 20px 20px 0 0;
+    overflow: hidden;
+}
+
+.main-illustration {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.content {
+    padding: 30px 40px 40px 40px; /* Внутрішні відступи */
+}
+
+h1 {
+    color: var(--color-primary-text);
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 1rem;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+/* Стилі для форми */
+input[type="email"] {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 1rem;
+    text-align: center; /* Текст email по центру, як у дизайні */
+}
+
+/* Стилі для помилки (error.jpg) */
+.error-message {
+    color: var(--color-error);
+    font-size: 0.8rem;
+    height: 1em;
+    margin-top: -5px;
+    margin-bottom: 15px;
+}
+
+/* Стиль при невалідній валідації */
+.invalid {
+    border-color: var(--color-error) !important;
+}
+
+button[type="submit"] {
+    width: 100%;
+    padding: 15px;
+    background-color: var(--color-button);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+    button[type="submit"]:hover {
+        background-color: #333;
+    }
+
+
+/* Стилі для Success Dialog (success.jpg) */
+.success-dialog {
+    max-width: 350px;
+    padding: 40px;
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.success-icon {
+    width: 80px; /* Більший розмір для іконки успіху */
+    margin-bottom: 15px;
+    border-radius: 50%; /* Надає круглу форму, як на дизайні */
+}
+
+.success-dialog h2 {
+    color: var(--color-primary-text);
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+#dismiss-button {
+    width: 100%;
+    padding: 15px;
+    background-color: var(--color-button);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+    #dismiss-button:hover {
+        background-color: #333;
+    }
